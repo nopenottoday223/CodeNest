@@ -1,11 +1,29 @@
-<div align="center">
+# CodeNest Business Website
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Static React + TypeScript + Tailwind website for **CodeNest** (*Ideas into Applications*), pre-configured for effortless deployment on **Netlify** or **GitHub Pages**.
 
-  <h1>Built with AI Studio</h2>
+## Local Development
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```bash
+npm install
+npm run dev
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Build for Production
 
-</div>
+```bash
+npm run build
+```
+
+This generates a clean static site in `dist/` with relative asset paths (`base: './'`).
+
+## Deploy to Netlify
+
+1. Push this repository to GitHub (or drag-and-drop the `dist/` folder in Netlify Drop).
+2. Connect the repo in Netlify — `netlify.toml` is already configured with `npm run build` and publish directory `dist`.
+3. The inquiry form includes `data-netlify="true"` so Netlify Forms captures submissions automatically alongside the direct WhatsApp dispatch to `+91 90022 11562`.
+
+## Deploy to GitHub Pages
+
+1. Run `npm run build`.
+2. Publish the `dist/` folder via GitHub Pages (`gh-pages` branch or GitHub Actions). Relative asset paths (`base: './'`) work on both custom domains and `username.github.io/repo-name/` subpaths.
